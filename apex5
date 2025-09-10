@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Planet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Apex Planet</a>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Apex Planet</h1>
+            <p>Explore a new world of web development and innovation.</p>
+            <button id="learn-more-btn">Learn More</button>
+        </div>
+        [Image of a minimalist, clean web design]
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Apex Planet. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
